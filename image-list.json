@@ -1,0 +1,67 @@
+{
+  "total": 6,
+  "style": "botanical watercolor",
+  "palette": [
+    "#B0236A",
+    "#EBC3D8",
+    "#FBF5EF",
+    "#3D6A46",
+    "#2A1530"
+  ],
+  "items": [
+    {
+      "id": "IMG-001",
+      "block": "生活事蹟・起點「父母的遊艇年代」",
+      "type": "概念",
+      "ratio": "4:3",
+      "ref": "無",
+      "zh": "父母早年經營遊艇製造的工坊，前景一盆蝴蝶蘭，暗示日後轉型。",
+      "en": "A sunlit 1990s Taiwanese boatyard workshop where a gleaming white motor-yacht hull rests on wooden supports, a husband and wife in work clothes seen from behind inspecting the hull, tools and coiled ropes on the floor, and in the foreground a single potted pink phalaenopsis orchid on a workbench catching the morning light, hinting at the family's future. Delicate botanical watercolor illustration on warm cream paper (#FBF5EF) with fine aubergine ink linework (#2A1530), translucent phalaenopsis-magenta (#B0236A) and petal-pink (#EBC3D8) washes, small leaf-green (#3D6A46) accents, soft natural light, visible paper grain, gentle and optimistic mood, no text, no letters, no logos, no watermark."
+    },
+    {
+      "id": "IMG-002",
+      "block": "生活事蹟・求學「口腔衛生學系的訓練」",
+      "type": "概念",
+      "ratio": "4:3",
+      "ref": "無",
+      "zh": "口腔衛生系學生的實驗桌：牙齒模型、牙刷，一枝蝴蝶蘭斜躺在牙膏旁。",
+      "en": "A tidy university dental-hygiene lab bench seen at a gentle overhead angle: a white tooth model, a row of toothbrushes, a glass beaker and notebook, and a fresh sprig of pink phalaenopsis orchid lying diagonally across a plain unbranded toothpaste tube, a young student's hands in lab gloves taking notes at the edge of the frame. Delicate botanical watercolor illustration on warm cream paper (#FBF5EF) with fine aubergine ink linework (#2A1530), translucent phalaenopsis-magenta (#B0236A) and petal-pink (#EBC3D8) washes, small leaf-green (#3D6A46) accents, soft natural light, visible paper grain, gentle and optimistic mood, no text, no letters, no logos, no watermark."
+    },
+    {
+      "id": "IMG-003",
+      "block": "生活事蹟・2009–2014「從代工廠到蘭花之都」",
+      "type": "概念",
+      "ratio": "4:3",
+      "ref": "無",
+      "zh": "清晨的台南六甲田野，紫白相間的工廠與庭園遊艇，在地員工騎機車上班。",
+      "en": "Dawn over rural Liujia in Tainan, Taiwan: green rice paddies and low hills, a modest lavender-and-white striped factory building with a pergola dripping with blooming orchids, a white yacht displayed on a lawn beside a lotus pond, and a few local workers arriving on scooters along a quiet country road. Delicate botanical watercolor illustration on warm cream paper (#FBF5EF) with fine aubergine ink linework (#2A1530), translucent phalaenopsis-magenta (#B0236A) and petal-pink (#EBC3D8) washes, small leaf-green (#3D6A46) accents, soft natural light, visible paper grain, gentle and optimistic mood, no text, no letters, no logos, no watermark."
+    },
+    {
+      "id": "IMG-004",
+      "block": "地方足跡・開場「讓遊子回家工作」",
+      "type": "概念",
+      "ratio": "4:3",
+      "ref": "無",
+      "zh": "背著背包的年輕人走回鄉間，遠處花廊下的工廠大門，長輩在門口揮手。",
+      "en": "A young adult with a backpack walking down a sun-dappled village road toward a factory gate framed by an arch of hanging orchids, an elderly parent waving warmly from the gate, betel-nut palms and farmland on either side, a feeling of homecoming in a small Taiwanese town. Delicate botanical watercolor illustration on warm cream paper (#FBF5EF) with fine aubergine ink linework (#2A1530), translucent phalaenopsis-magenta (#B0236A) and petal-pink (#EBC3D8) washes, small leaf-green (#3D6A46) accents, soft natural light, visible paper grain, gentle and optimistic mood, no text, no letters, no logos, no watermark."
+    },
+    {
+      "id": "IMG-005",
+      "block": "地方足跡・收尾「產學與青年分享」",
+      "type": "概念",
+      "ratio": "4:3",
+      "ref": "無",
+      "zh": "玻璃溫室裡的分享課：講者背影對著大學生，桌上擺著蘭花瓶苗。",
+      "en": "Inside a bright glasshouse full of orchids, a speaker in a navy blazer seen from behind gestures toward a circle of attentive university students seated on wooden benches, a long table in front holding glass flasks of tiny orchid tissue-culture seedlings and potted phalaenopsis, ceiling fans and white canvas shades overhead. Delicate botanical watercolor illustration on warm cream paper (#FBF5EF) with fine aubergine ink linework (#2A1530), translucent phalaenopsis-magenta (#B0236A) and petal-pink (#EBC3D8) washes, small leaf-green (#3D6A46) accents, soft natural light, visible paper grain, gentle and optimistic mood, no text, no letters, no logos, no watermark."
+    },
+    {
+      "id": "IMG-006",
+      "block": "聯絡與連結・主圖",
+      "type": "概念",
+      "ratio": "4:5",
+      "ref": "無",
+      "zh": "植物圖鑑式的一枝蝴蝶蘭花梗，五朵盛開、兩個花苞。",
+      "en": "A single gracefully arching phalaenopsis flower spike in the style of a classic botanical plate: five open magenta-pink blooms graduating to two closed buds at the tip, broad glossy leaves at the base, faint pencil construction lines and a few aerial roots, generous empty cream margins around the subject. Delicate botanical watercolor illustration on warm cream paper (#FBF5EF) with fine aubergine ink linework (#2A1530), translucent phalaenopsis-magenta (#B0236A) and petal-pink (#EBC3D8) washes, small leaf-green (#3D6A46) accents, soft natural light, visible paper grain, gentle and optimistic mood, no text, no letters, no logos, no watermark."
+    }
+  ]
+}
